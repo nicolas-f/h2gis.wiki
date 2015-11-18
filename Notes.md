@@ -7,3 +7,9 @@ PostGIS has a jdbc:postgres_jts: Driver that let the user the choice to switch b
 ```sql
 create table roads(the_geom MultiLineString) as select ST_GeomFromText(the_geom) from CSVREAD('/home/user/roads.csv');
 ```
+
+
+d8 flow stats mode
+```sh
+java -Dh2gis.RasterProcessingInMemory=true -Dh2gis.logflowaccumstats=true -Xmx3024M -jar orbisgis.jar $* --nofailmode
+```
